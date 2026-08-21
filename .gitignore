@@ -1,0 +1,43 @@
+# deps
+node_modules/
+.pnp
+.pnp.*
+
+# next
+/.next/
+/out/
+next-env.d.ts
+
+# production
+/build
+
+# env
+.env
+.env*.local
+.env.local
+
+# ide
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+
+# temp / references (14MB reel + raw scraped HTML)
+references/
+scripts/ig-*.html
+public/videos/*.json
+public/assets/generated/
+public/videos-*.json
+
+# playwright test artifacts
+.playwright-mcp/
+*-test-*.png
+
+# bun
+bun.lockb
